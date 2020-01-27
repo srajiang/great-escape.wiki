@@ -1,1 +1,1 @@
-Welcome to the jumpjump wiki!
+# Great Bento Escape
