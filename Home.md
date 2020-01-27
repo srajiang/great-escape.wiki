@@ -1,6 +1,6 @@
 # Great Bento Escape
 
-You are a little tamago roll trying to escape the bento. Don't fall off the sushi platters and get points for leaping successfuly to freedom. 
+You are a little tamago roll trying to escape the bento. Don't fall off the sushi platters and get points for leaping successfully to freedom. 
 
 ## Background
 
@@ -17,3 +17,7 @@ This game features:
 * Background color gradient change over time as you progress through the game. 
 * Sound elements that reinforce the reward of landing on the mark (i.e. right on the center of the platform).
 * Delightful physics of launching the character, the flip, and the landing.
+
+Please see: 
+* Game Components
+* UI components
