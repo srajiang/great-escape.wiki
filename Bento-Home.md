@@ -6,7 +6,7 @@ You are a little tamago roll trying to escape the bento. Don't fall off the sush
 
 ## Background
 
-A popular WeChat mini program game called Jump Jump became very popular earlier this year and is frustrating, delightful and addictive. I wanted to see what it takes to make a truly delightful game play experience so I built a game which shares a similar mechanic.  
+A popular WeChat mini program game called Jump Jump became very popular earlier this year and is frustrating, delightful and addictive. I wanted to get experience working with game loop mechanics & 3d game rendering so I built a game which shares a similar mechanic.  
 
 Original Jump Jump (Tiao Yi Tiao) 
 https://www.youtube.com/watch?v=Ee3IOH-ILuI
