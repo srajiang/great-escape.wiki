@@ -13,11 +13,11 @@
 ## MVP #2: Game Physics
 [] Jump function, game loop + rerender
 
-# MVP #3: 3D Components + UI
+## MVP #3: 3D Components + UI
 [] - 3D game assets for tamago, sushi platter, maki etc. 
 [] - Rendering assets in the game via 3js
 [] - Set up OrthoGraphic camera
 [] - Sounds
 
-# MVP #4: Heroku hosting
+## MVP #4: Heroku hosting
  
