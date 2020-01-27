@@ -18,9 +18,10 @@ This game features:
 * Smooth visual style, elements appearing in the view in an isometric pattern. 
 * Background color gradient change over time as you progress through the game. 
 * Sound elements that reinforce the reward of landing on the mark (i.e. right on the center of the platform).
-* Delightful physics of launching the character, the flip, and the landing.
+* Delightful physics: launching the character, the flip, and the landing.
 
 Please see: 
-* Game Components
-* UI components
+* [Functionality / MVP](https://github.com/srajiang/jumpjump/wiki/Functionality-&-MVP) 
+* [Game Components](https://github.com/srajiang/jumpjump/wiki/Game-Components)
+* [UI Components](https://github.com/srajiang/jumpjump/wiki/UI-Components)
 
